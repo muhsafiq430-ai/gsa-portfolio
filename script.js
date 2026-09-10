@@ -22,8 +22,8 @@ document.addEventListener('DOMContentLoaded', () => {
   // === HERO TOGGLE ===
   const toggleBtns = document.querySelectorAll('.toggle-btn');
   const heroDesc = document.getElementById('hero-desc');
-  const devDesc = 'Membangun solusi web dengan <strong>Next.js 14 & React</strong>, merancang arsitektur database dengan <strong>MySQL & Normalisasi 3NF</strong>, dan mengembangkan algoritma dengan <strong>Python OOP</strong>. Dari hardware (Arduino) hingga full-stack web system.';
-  const comDesc = 'Sebagai <strong>Staf Humas HMPTI</strong>, menjembatani mahasiswa TI dengan sumber daya belajar. Di <strong>AIESEC Future Leaders</strong> (Grup Pentagram), menyusun Future Vision & Call to Action untuk kontribusi teknologi di Indonesia.';
+  const devDesc = 'Membangun solusi web modern dengan <strong>Next.js 14 & React</strong>, perancangan sistem <strong>AI & NLP Spam/Scam Detection</strong>, arsitektur database <strong>MySQL 3NF</strong>, dan algoritma cerdas berbasis <strong>Python OOP</strong>.';
+  const comDesc = 'Berdedikasi sebagai <strong>Volunteer Gerakan Mengajar Desa</strong>, <strong>Staf Humas HMPTI</strong>, dan alumni <strong>AIESEC Future Leaders</strong> untuk menciptakan dampak positif bagi pendidikan serta ekosistem teknologi kampus.';
   
   toggleBtns.forEach(btn => {
     btn.addEventListener('click', () => {
